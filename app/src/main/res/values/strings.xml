@@ -1,0 +1,192 @@
+<resources>
+    <string name="app_name">ChartPulse</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_watchlist">Watchlist</string>
+    <string name="nav_chart">Chart</string>
+
+    <!-- API Key Onboarding -->
+    <string name="api_key_title">Connect Market Data</string>
+    <string name="api_key_subtitle">Enter your London Strategic Edge (LSE Data 3.0) API key to enable live streaming quotes and historical charts.</string>
+    <string name="api_key_docs_hint">Docs: londonstrategicedge.com/api-documentation</string>
+    <string name="api_key_label">LSE API Key</string>
+    <string name="api_key_placeholder">Paste your X-API-Key here…</string>
+    <string name="api_key_connect">Verify &amp; Connect</string>
+    <string name="api_key_save_continue">Save &amp; Continue</string>
+    <string name="api_key_verifying">Verifying key with LSE…</string>
+    <string name="api_key_change">API Key Settings</string>
+    <string name="api_key_show_cd">Toggle API key visibility</string>
+    <string name="api_key_connected">Live WS Connected</string>
+    <string name="api_key_connecting">Connecting Live Feed…</string>
+    <string name="api_key_disconnected">Feed Offline</string>
+
+    <!-- Watchlist Screen -->
+    <string name="watchlist_add_list">+ Add list</string>
+    <string name="watchlist_search_cd">Search symbols</string>
+    <string name="watchlist_refresh_cd">Refresh quotes</string>
+    <string name="watchlist_lists_menu_cd">Watchlist options</string>
+    <string name="watchlist_flag_filter_cd">Filter flagged symbols</string>
+    <string name="watchlist_empty_flagged">No flagged symbols in this list</string>
+    <string name="watchlist_empty_list">Watchlist is empty. Tap search to add symbols.</string>
+    <string name="watchlist_open_chart">Open Chart</string>
+    <string name="watchlist_today">today</string>
+    <string name="watchlist_overview">Overview</string>
+    <string name="watchlist_new_list_title">Create new watchlist</string>
+    <string name="watchlist_new_list_hint">List name (e.g. Forex, Tech)</string>
+    <string name="watchlist_create">Create</string>
+    <string name="watchlist_cancel">Cancel</string>
+    <string name="watchlist_flag_toggle">Toggle Flag</string>
+    <string name="watchlist_remove_symbol">Remove</string>
+
+    <!-- Overview Stats -->
+    <string name="stat_open">Open</string>
+    <string name="stat_high">Day High</string>
+    <string name="stat_low">Day Low</string>
+    <string name="stat_prev_close">Prev Close</string>
+
+    <!-- Chart Screen -->
+    <string name="chart_symbol_picker_title">Select Symbol</string>
+    <string name="chart_timeframe_picker_title">Select Interval</string>
+    <string name="chart_style_picker_title">Chart Style</string>
+    <string name="chart_indicators_title">Indicators</string>
+    <string name="chart_style_candles">Candles</string>
+    <string name="chart_style_hollow">Hollow Candles</string>
+    <string name="chart_style_bars">Bars (OHLC)</string>
+    <string name="chart_style_line">Line</string>
+    <string name="chart_style_area">Area</string>
+    <string name="chart_fit_cd">Fit chart content</string>
+    <string name="chart_settings_cd">Chart settings</string>
+    <string name="chart_fullscreen_cd">Toggle fullscreen</string>
+    <string name="chart_style_cd">Change chart style</string>
+    <string name="chart_drawings_cd">Toggle drawing toolbar</string>
+    <string name="chart_indicators_cd">Chart indicators</string>
+    <string name="chart_alerts_cd">Price alerts</string>
+    <string name="chart_undo_cd">Undo drawing</string>
+    <string name="chart_redo_cd">Redo drawing</string>
+    <string name="chart_loading">Loading LSE market data…</string>
+    <string name="chart_loading_older_history">Loading older bars…</string>
+    <string name="chart_retry">Retry</string>
+    <string name="chart_error_prefix">Unable to load market data</string>
+    <string name="chart_history_retry">Retry History</string>
+    <string name="chart_crosshair_cd">Crosshair &amp; OHLCV Tooltip</string>
+    <string name="timeframe_section_seconds">SECONDS</string>
+    <string name="timeframe_section_minutes">MINUTES</string>
+    <string name="timeframe_section_hours">HOURS</string>
+    <string name="timeframe_section_days_higher">DAYS &amp; HIGHER</string>
+    <string name="timeframe_add_custom_title">ADD CUSTOM INTERVAL</string>
+    <string name="timeframe_custom_value_hint">e.g. 2</string>
+    <string name="timeframe_remove_custom_cd">Remove custom interval</string>
+
+    <!-- Drawing Tools -->
+    <string name="tool_cursor">Pan &amp; Zoom</string>
+    <string name="tool_crosshair">Crosshair &amp; Tooltip</string>
+    <string name="tool_trend_line">Trend Line</string>
+    <string name="tool_horizontal_line">Horizontal Line</string>
+    <string name="tool_horizontal_ray">Horizontal Ray</string>
+    <string name="tool_vertical_line">Vertical Line</string>
+    <string name="tool_ray">Trend Ray</string>
+    <string name="tool_long_position">Long Position</string>
+    <string name="tool_short_position">Short Position</string>
+    <string name="tool_rectangle">Rectangle Zone</string>
+    <string name="tool_fib">Fib Retracement</string>
+    <string name="tool_measure">Price Range</string>
+    <string name="tool_brush">Brush</string>
+    <string name="tool_text">Text Note</string>
+    <string name="tool_clear_all">Clear All Drawings</string>
+    <string name="tool_toggle_visibility">Hide or show drawings</string>
+    <string name="tool_add_note_title">Add Chart Annotation</string>
+    <string name="tool_add_note_hint">Enter note text (e.g. Support, FVG)</string>
+    <string name="tool_magnet_cd">Toggle Magnet mode (snap to wicks and bodies)</string>
+    <string name="drawing_settings_trendline">Trendline</string>
+    <string name="drawing_settings_rectangle">Rectangle</string>
+    <string name="drawing_tab_style">Style</string>
+    <string name="drawing_tab_text">Text</string>
+    <string name="drawing_tab_coordinates">Coordinates</string>
+    <string name="drawing_tab_visibility">Visibility</string>
+    <string name="drawing_line_label">Line</string>
+    <string name="drawing_extend_label">Extend</string>
+    <string name="drawing_middle_point">Middle point</string>
+    <string name="drawing_price_labels">Price labels</string>
+    <string name="drawing_section_info">INFO</string>
+    <string name="drawing_stats_label">Stats</string>
+    <string name="drawing_stats_position">Stats position</string>
+    <string name="drawing_always_show_stats">Always show stats</string>
+    <string name="drawing_rect_border">Border</string>
+    <string name="drawing_rect_background">Background</string>
+    <string name="drawing_rect_middle_line">Middle line</string>
+    <string name="drawing_add_text_hint">Add text</string>
+    <string name="drawing_text_alignment">Text alignment</string>
+    <string name="drawing_lock_position">Lock drawing position</string>
+    <string name="drawing_visibility_desc">Choose which chart intervals display this drawing on this ticker.</string>
+    <string name="drawing_action_color_cd">Change drawing color</string>
+    <string name="drawing_action_settings_cd">Drawing settings</string>
+    <string name="drawing_action_lock_cd">Lock or unlock drawing</string>
+    <string name="drawing_action_delete_cd">Delete drawing</string>
+
+    <!-- Price Alerts -->
+    <string name="alerts_title">Price Alerts</string>
+    <string name="alerts_target_hint">Target price</string>
+    <string name="alerts_above">Crossing Up (≥)</string>
+    <string name="alerts_below">Crossing Down (≤)</string>
+    <string name="alerts_create">Create Alert</string>
+    <string name="alerts_empty">No active alerts for this symbol</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_tab_symbol">Symbol</string>
+    <string name="settings_tab_status">Status line</string>
+    <string name="settings_tab_scales">Scales &amp; lines</string>
+    <string name="settings_tab_canvas">Canvas</string>
+    <string name="settings_tab_trading">Trading</string>
+    <string name="settings_section_candles">CANDLES</string>
+    <string name="settings_section_data_mod">DATA MODIFICATION</string>
+    <string name="settings_section_status">STATUS LINE</string>
+    <string name="settings_section_scales">PRICE SCALE &amp; LABELS</string>
+    <string name="settings_section_appearance">CHART BASIC STYLES</string>
+    <string name="settings_section_canvas_scales">SCALES</string>
+    <string name="settings_section_trading">REALTIME &amp; CONTINUITY</string>
+    <string name="settings_color_by_prev">Color bars based on previous close</string>
+    <string name="settings_color_preset">Color preset</string>
+    <string name="settings_preset_monochrome">Monochrome</string>
+    <string name="settings_preset_classic">Classic</string>
+    <string name="settings_body">Body</string>
+    <string name="settings_borders">Borders</string>
+    <string name="settings_wick">Wick</string>
+    <string name="settings_last_price_line">Last price line</string>
+    <string name="settings_precision">Precision</string>
+    <string name="settings_timezone">Timezone</string>
+    <string name="settings_symbol_title">Symbol title</string>
+    <string name="settings_market_status">Open market status</string>
+    <string name="settings_ohlc_values">OHLC values</string>
+    <string name="settings_bar_change">Bar change values</string>
+    <string name="settings_floating_tooltip">Floating crosshair tooltip</string>
+    <string name="settings_volume_bar">Volume histogram</string>
+    <string name="settings_last_price_label">Symbol last price label</string>
+    <string name="settings_countdown">Countdown to bar close</string>
+    <string name="settings_high_low_labels">High &amp; low price labels</string>
+    <string name="settings_scale_mode">Scale mode</string>
+    <string name="settings_invert_scale">Invert price scale</string>
+    <string name="settings_crosshair_magnet">Crosshair magnet</string>
+    <string name="settings_background">Background</string>
+    <string name="settings_canvas_light">Light (White)</string>
+    <string name="settings_canvas_dark">Dark (Black)</string>
+    <string name="settings_vertical_grid">Vertical grid lines</string>
+    <string name="settings_horizontal_grid">Horizontal grid lines</string>
+    <string name="settings_crosshair">Crosshair</string>
+    <string name="settings_crosshair_style">Crosshair line style</string>
+    <string name="settings_watermark">Watermark</string>
+    <string name="settings_scale_text_size">Scale font size</string>
+    <string name="settings_smooth_candles">Smooth continuous candles (no gaps)</string>
+    <string name="settings_bid_ask_lines">Show live Bid / Ask lines</string>
+    <string name="settings_template">Template</string>
+    <string name="settings_ok">Ok</string>
+    <string name="settings_close_cd">Close settings</string>
+
+    <!-- Search Dialog -->
+    <string name="search_title">Symbol Search</string>
+    <string name="search_hint">Search LSE symbols (e.g. AAPL, NQ, EUR/USD, BTC/USD)…</string>
+    <string name="search_no_results">No catalog match — add directly below</string>
+    <string name="search_added">Added</string>
+    <string name="search_add">Add</string>
+    <string name="search_clear_cd">Clear search</string>
+</resources>

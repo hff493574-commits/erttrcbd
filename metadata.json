@@ -1,0 +1,6 @@
+{
+  "name": "ChartPulse",
+  "description": "TradingView-inspired financial watchlist and interactive Lightweight Charts app for futures, forex, and crypto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
